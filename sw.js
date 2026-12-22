@@ -1,6 +1,6 @@
 /* MY HOMS — Service Worker (dibuat otomatis oleh build_gh.py, versi 1.37.3). */
-const CACHE_NAME = 'myhoms-1-37-3-tsp2218';
-const PRECACHE = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './assets/style.c3118d52eb.css', './assets/app.tsp2218.js'];
+const CACHE_NAME = 'myhoms-1-37-3-tsp2219';
+const PRECACHE = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './assets/style.c3118d52eb.css', './assets/app.tsp2219.js'];
 
 self.addEventListener('install', function (event) {
   event.waitUntil(caches.open(CACHE_NAME).then(function (c) { return c.addAll(PRECACHE); }));
